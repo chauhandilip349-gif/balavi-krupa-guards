@@ -1,81 +1,114 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="gu">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Balavi Krupa Guards | Gondal</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#101010;color:white}
-header{background:#080808;padding:22px;text-align:center;border-bottom:2px solid gold}
-header h1{color:gold;font-size:27px}
-header p{color:white;margin-top:8px}
-.hero{text-align:center;padding:65px 18px;background:linear-gradient(135deg,#171717,#3b2c0c)}
-.hero h2{font-size:34px;color:gold;margin-bottom:15px}
-.hero p{font-size:17px;line-height:1.7}
-.btn{display:inline-block;background:gold;color:black;padding:13px 24px;border-radius:7px;text-decoration:none;font-weight:bold;margin:18px 5px}
-section{padding:35px 18px;text-align:center}
-h2{color:gold;margin-bottom:20px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:15px}
-.product{background:#202020;border:1px solid #9c7925;padding:25px 10px;border-radius:12px}
-.product h3{color:gold;margin-bottom:10px}
-.product p{font-size:14px}
-.about{background:#191919;line-height:1.8}
-.contact{background:#080808;line-height:2}
-footer{background:#000;text-align:center;padding:20px;color:gold}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Balavi Krupa Guards, Gondal - Loading vehicle safety guards and carrier. Bolero, Bolero Max, Super Carry, Tata Intra, Mahindra Veero and more.">
+  <meta name="theme-color" content="#101010">
+  <title>Balavi Krupa Guards | Gondal</title>
+  <style>
+    :root{--gold:#d9a928;--gold2:#f6d477;--ink:#101010;--panel:#191919;--muted:#bdbdbd}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0c0c0c;color:#fff;font-family:Arial,"Noto Sans Gujarati",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(10,10,10,.94);backdrop-filter:blur(10px);border-bottom:1px solid #292929}
+    .nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.4px;font-size:18px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;font-size:14px;color:#eee}nav a:hover{color:var(--gold)}
+    .hero{padding:76px 0 68px;background:radial-gradient(ellipse at 80% 20%,#59400e 0,transparent 34%),linear-gradient(135deg,#171717,#080808 70%);border-bottom:1px solid #292929}
+    .tag{display:inline-block;border:1px solid #8c6b20;color:var(--gold2);padding:6px 12px;border-radius:30px;font-size:12px;letter-spacing:1px;font-weight:bold}
+    h1{font-size:clamp(38px,7vw,70px);line-height:1.08;margin:20px 0 16px;max-width:760px}h1 span{color:var(--gold)}
+    .lead{color:#d1d1d1;max-width:650px;font-size:18px;margin:0 0 28px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-block;padding:13px 21px;border-radius:8px;font-weight:bold;background:var(--gold);color:#111}.btn.alt{border:1px solid #777;background:transparent;color:#fff}
+    section{padding:62px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(27px,4vw,39px);margin:8px 0 10px}.sub{color:var(--muted);margin:0 0 28px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:linear-gradient(145deg,#202020,#141414);border:1px solid #303030;border-radius:14px;padding:22px;min-height:180px;transition:.2s}.product:hover{border-color:#9a7625;transform:translateY(-3px)}
+    .symbol{width:48px;height:48px;border-radius:12px;background:#33270d;color:var(--gold2);display:grid;place-items:center;font-size:25px;margin-bottom:14px}
+    .product h3{margin:0 0 6px;font-size:19px}.product p{margin:0;color:#bdbdbd;font-size:14px}
+    .about{background:#151515;border-block:1px solid #292929}.aboutgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .feature{display:flex;gap:12px;margin:14px 0;color:#e4e4e4}.tick{color:var(--gold);font-weight:bold}
+    .callout{padding:28px;border:1px solid #5e4819;background:linear-gradient(135deg,#241c0b,#151515);border-radius:16px}
+    .callout strong{color:var(--gold2);font-size:22px;display:block;margin-bottom:8px}
+    .contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contactbox{background:var(--panel);border:1px solid #303030;padding:22px;border-radius:12px}.contactbox small{color:var(--gold);font-weight:bold;letter-spacing:1px}.contactbox p{margin:7px 0 0;color:#eee}
+    footer{border-top:1px solid #292929;padding:24px 0;color:#aaa;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float{position:fixed;right:18px;bottom:18px;z-index:20;background:#20c767;color:white;border-radius:50px;padding:13px 18px;font-weight:bold;box-shadow:0 5px 25px #0008}
+    @media(max-width:760px){nav{display:none}.hero{padding:58px 0}.grid{grid-template-columns:1fr 1fr}.aboutgrid,.contactgrid{grid-template-columns:1fr}}
+    @media(max-width:480px){.grid{grid-template-columns:1fr}.brand{font-size:16px}.lead{font-size:16px}}
+  </style>
 </head>
 <body>
-
 <header>
-<h1>BALAVI KRUPA GUARDS</h1>
-<p>Premium Loading Vehicle Safety Guards</p>
+  <div class="wrap nav">
+    <a class="brand" href="#home">BALAVI KRUPA <span>GUARDS</span></a>
+    <nav><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+919106626101">Call Now</a>
+  </div>
 </header>
 
-<div class="hero">
-<h2>STRONG PROTECTION<br>PERFECT FITTING</h2>
-<p>All Types Loading Vehicle Safety Guards & Carrier</p>
-<p>Wholesale & Retail Available</p>
-<a class="btn" href="https://wa.me/919106626101">WHATSAPP NOW</a>
-<a class="btn" href="tel:9106626101">CALL NOW</a>
-</div>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <span class="tag">QUALITY • STRENGTH • TRUST</span>
+      <h1>તમારા વાહનની સુરક્ષા માટે <span>મજબૂત ગાર્ડ્સ</span></h1>
+      <p class="lead">Balavi Krupa Guards, Gondal — Loading vehicles માટે safety guards અને carrier. મજબૂત બનાવટ, સારી ફિટિંગ અને વિશ્વાસભરી સર્વિસ.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/919106626101?text=Namaste%20Balavi%20Krupa%20Guards%2C%20mane%20guard%20vishe%20mahiti%20joie%20che." target="_blank" rel="noopener">WhatsApp પર પૂછો</a>
+        <a class="btn alt" href="#products">અમારા ગાર્ડ જુઓ</a>
+      </div>
+    </div>
+  </section>
 
-<section>
-<h2>OUR PRODUCTS</h2>
-<div class="products">
-<div class="product"><h3>Bolero Guard</h3><p>Strong & Premium Quality</p></div>
-<div class="product"><h3>Bolero Maxx</h3><p>Perfect Fitting Guard</p></div>
-<div class="product"><h3>Super Carry</h3><p>Heavy Duty Guard</p></div>
-<div class="product"><h3>Ashok Leyland</h3><p>Safety Guard</p></div>
-<div class="product"><h3>Mahindra Veero</h3><p>Premium Guard</p></div>
-<div class="product"><h3>Tector Guard</h3><p>Strong Quality</p></div>
-<div class="product"><h3>Bada Dost</h3><p>Heavy Duty Guard</p></div>
-<div class="product"><h3>All Types Carrier</h3><p>Available Here</p></div>
-</div>
-</section>
+  <section id="products">
+    <div class="wrap">
+      <div class="eyebrow">Our Products</div>
+      <h2>અમારી પ્રોડક્ટ્સ</h2>
+      <p class="sub">વિવિધ loading vehicles માટે safety guards અને carrier.</p>
+      <div class="grid">
+        <article class="product"><div class="symbol">🚙</div><h3>Mahindra Bolero Guard</h3><p>Bolero માટે મજબૂત અને ઉપયોગી safety guard.</p></article>
+        <article class="product"><div class="symbol">🛻</div><h3>Bolero Maxx Guard</h3><p>Bolero Maxx pickup માટે guard અને carrier options.</p></article>
+        <article class="product"><div class="symbol">🚚</div><h3>Super Carry Guard</h3><p>Maruti Super Carry માટે safety guard.</p></article>
+        <article class="product"><div class="symbol">🚛</div><h3>Tata Intra Guard</h3><p>Tata Intra loading vehicle માટે guard.</p></article>
+        <article class="product"><div class="symbol">🚐</div><h3>Mahindra Veero Guard</h3><p>Mahindra Veero માટે guard options.</p></article>
+        <article class="product"><div class="symbol">⚙️</div><h3>Other Vehicle Guards</h3><p>Ashok Leyland, Bada Dost, Chhota Hathi અને અન્ય મોડલ માટે પૂછો.</p></article>
+      </div>
+    </div>
+  </section>
 
-<section class="about">
-<h2>ABOUT OUR COMPANY</h2>
-<p>Welcome to Balavi Krupa Guards.</p>
-<p>We provide all types of loading vehicle safety guards and carriers with quality, strength and perfect fitting.</p>
-<p>Wholesale orders are welcome from all over Gujarat.</p>
-</section>
+  <section class="about" id="about">
+    <div class="wrap aboutgrid">
+      <div>
+        <div class="eyebrow">About Us</div>
+        <h2>Balavi Krupa Guards</h2>
+        <p class="sub">Gondal, Rajkot, Gujarat માં loading vehicle safety guards અને carrier માટે સંપર્ક કરો. યોગ્ય મોડલ અને તમારી જરૂરિયાત મુજબ માહિતી મેળવવા અમને WhatsApp અથવા ફોન કરો.</p>
+        <div class="feature"><span class="tick">✓</span><span>વિવિધ loading vehicle મોડલ માટે ગાર્ડ્સ</span></div>
+        <div class="feature"><span class="tick">✓</span><span>ફિટિંગ અને પ્રોડક્ટની માહિતી માટે સીધો સંપર્ક</span></div>
+        <div class="feature"><span class="tick">✓</span><span>Wholesale ઓર્ડર માટે પણ પૂછપરછ સ્વીકાર્ય</span></div>
+      </div>
+      <div class="callout">
+        <strong>તમારા વાહન માટે કયો ગાર્ડ જોઈએ છે?</strong>
+        <p>વાહનનું નામ અને મોડલ WhatsApp પર મોકલો. ભાવ, ઉપલબ્ધતા અને ઓર્ડર વિશે માહિતી મેળવો.</p>
+        <a class="btn" href="https://wa.me/919106626101?text=Namaste%2C%20mare%20vehicle%20guard%20no%20bhav%20ane%20mahiti%20joie%20che." target="_blank" rel="noopener">હમણાં પૂછપરછ કરો</a>
+      </div>
+    </div>
+  </section>
 
-<section class="contact">
-<h2>CONTACT US</h2>
-<p><b>BALAVI KRUPA GUARDS</b></p>
-<p>📞 91066 26101</p>
-<p>📍 Gondal, Rajkot, Gujarat</p>
-<p>National Highway, Near Marketing Yard, Gundala Chokdi, Gondal</p>
-<a class="btn" href="https://wa.me/919106626101">CHAT ON WHATSAPP</a>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Balavi+Krupa+Guards+Gondal">GOOGLE MAP</a>
-</section>
-
-<footer>
-<p>© 2026 BALAVI KRUPA GUARDS</p>
-<p>QUALITY • STRENGTH • TRUST</p>
-</footer>
-
+  <section id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>સંપર્ક કરો</h2>
+      <p class="sub">ઓર્ડર, ભાવ અને વધુ માહિતી માટે અમારો સંપર્ક કરો.</p>
+      <div class="contactgrid">
+        <div class="contactbox"><small>PHONE / WHATSAPP</small><p><a href="tel:+919106626101">+91 91066 26101</a></p></div>
+        <div class="contactbox"><small>LOCATION</small><p>Gondal, Rajkot, Gujarat, India</p></div>
+        <div class="contactbox"><small>BUSINESS</small><p>Balavi Krupa Guards</p></div>
+        <div class="contactbox"><small>INSTAGRAM</small><p><a href="https://www.instagram.com/balavi_krupa_guards_official/" target="_blank" rel="noopener">@balavi_krupa_guards_official</a></p></div>
+      </div>
+      <div class="actions" style="margin-top:22px">
+        <a class="btn" href="https://wa.me/919106626101" target="_blank" rel="noopener">WhatsApp Message</a>
+        <a class="btn alt" href="tel:+919106626101">Call 91066 26101</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year">2026</span> Balavi Krupa Guards. All rights reserved.</span><span>Gondal • Rajkot • Gujarat</span></div></footer>
+<a class="float" href="https://wa.me/919106626101" target="_blank" rel="noopener">WhatsApp</a>
 </body>
 </html>
